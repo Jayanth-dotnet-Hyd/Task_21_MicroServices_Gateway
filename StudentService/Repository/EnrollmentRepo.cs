@@ -8,11 +8,9 @@ namespace StudentService.Repository
     {
         new Enrollment
         {
-            Id = 1,
             StudentId = 101,
             StudentName = "Jai",
             CourseId = 2,
-            CourseTitle = "Cloud Computing"
         }
     };
     }

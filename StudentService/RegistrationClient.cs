@@ -15,7 +15,7 @@ namespace StudentService
             try
             {
                 
-                var course = await _client.GetFromJsonAsync<Course>($"api/Courses/{id}");
+                var course = await _client.GetFromJsonAsync<Course>($"Courses/{id}");
 
                 return course; 
             }

@@ -32,7 +32,7 @@ namespace StudentService.Controllers
                 return NotFound("Course not available.");
 
             
-            int newId = _repo.enrollments.Any() ? _repo.enrollments.Max(e => e.Id) + 1 : 1;
+            int newId = _repo.enrollments.Max(e => e.Id) + 1;
 
 
             var enrollments = new Enrollment
@@ -44,8 +44,8 @@ namespace StudentService.Controllers
                 CourseTitle = course.Title
             };
 
-            _repo.enrollments.Add(enrollment);
-
+            _repo.enrollments.Add(enrollments);
+            
             return CreatedAtAction(nameof(Get), new { id = enrollment.Id }, enrollment);
         }
     }
